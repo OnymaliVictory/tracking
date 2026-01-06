@@ -28,7 +28,7 @@ async function trackPackage() {
   }
 
   // Redirect to tracking page
-  window.location.href = `/html/track.html?id=${id}`;
+  window.location.href = `https://onymalivictory.github.io/tracking/html/track.html?id=${id}`;
 }
 
 // Attach to button
@@ -129,6 +129,6 @@ async function loadTrackingDetails() {
 }
 
 // --- Auto init for track.html ---
-if (window.location.pathname.includes("/html/track.html")) {
+if (window.location.pathname.includes("https://onymalivictory.github.io/tracking/html/track.html")) {
   loadTrackingDetails();
 }
